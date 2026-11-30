@@ -971,8 +971,8 @@ server.run()
 s3_config = {
     "bucket": "my-svg-bucket",
     "region": "us-east-1",
-    "access_key": "AKIAIOSFODNN7EXAMPLE",
-    "secret_key": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+    "access_key": "<YOUR_AWS_ACCESS_KEY_ID>",
+    "secret_key": "<YOUR_AWS_SECRET_ACCESS_KEY>"
 }
 
 # Import from S3
@@ -1065,8 +1065,8 @@ services:
     environment:
       - SVGG_AUTH_TOKEN=your-secret-token
       - SVGG_STORAGE_TYPE=s3
-      - AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
-      - AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+      - AWS_ACCESS_KEY_ID=<YOUR_AWS_ACCESS_KEY_ID>
+      - AWS_SECRET_ACCESS_KEY=<YOUR_AWS_SECRET_ACCESS_KEY>
     volumes:
       - ./data:/app/data
       - ./logs:/app/logs
